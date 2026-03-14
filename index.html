@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Saif Sufian Tonmoy — CSE Portfolio</title>
+  <meta name="description" content="Portfolio of Saif Sufian Tonmoy, CSE Student at Dhaka International University." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ========== CUSTOM CURSOR ========== -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- ========== LOADING SCREEN ========== -->
+  <div class="loader" id="loader">
+    <div class="loader-inner">
+      <span class="loader-text">SST</span>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+    </div>
+  </div>
+
+  <!-- ========== NAVIGATION ========== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-bracket">&lt;</span>Portfolio<span class="logo-bracket">/&gt;</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#achievements" class="nav-link">Achievements</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="nav-progress" id="navProgress"></div>
+  </nav>
+
+  <!-- ========== HERO SECTION ========== -->
+  <section class="hero" id="home">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-particles" id="heroParticles"></div>
+
+    <div class="hero-container">
+      <!-- Left Content -->
+      <div class="hero-content">
+        <div class="hero-greeting">
+          <span class="greeting-dot"></span>
+          <span>Hello Everyone 👋</span>
+        </div>
+        <h1 class="hero-title">
+          I'm <span class="highlight">Saif Sufian<br />Tonmoy</span>
+        </h1>
+        <div class="hero-badge">
+          <span class="badge-icon">&#9654;</span> CSE Student @ DIU
+        </div>
+        <p class="hero-desc">
+          Building the future with code. Passionate about programming,
+          problem-solving, and turning ideas into reality.
+        </p>
+        <div class="hero-skills-row">
+          <span class="skill-tag">C</span>
+          <span class="skill-tag">Java</span>
+          <span class="skill-tag">OOP</span>
+          <span class="skill-tag">DSA</span>
+        </div>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn btn-primary">
+            <span>View Projects</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+          <a href="#contact" class="btn btn-outline">Contact Me</a>
+        </div>
+        <div class="hero-social">
+          <a href="mailto:sstonmoy777@gmail.com" class="social-link" title="Email">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </a>
+          <a href="https://github.com" target="_blank" class="social-link" title="GitHub">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+          </a>
+          <a href="https://linkedin.com" target="_blank" class="social-link" title="LinkedIn">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Right: Image -->
+      <div class="hero-image-wrapper">
+        <div class="image-bg-shape"></div>
+        <div class="image-ring ring-1"></div>
+        <div class="image-ring ring-2"></div>
+        <div class="hero-img-frame">
+          <img src="Saif.jpg" alt="Saif Sufian Tonmoy" class="hero-img" />
+        </div>
+        <div class="floating-badge fb-1">
+          <span>&#128187;</span> C Programming
+        </div>
+        <div class="floating-badge fb-2">
+          <span>&#9749;</span> Java OOP
+        </div>
+        <div class="floating-badge fb-3">
+          <span>&#127891;</span> DIU CSE
+        </div>
+      </div>
+    </div>
+
+    <a href="#about" class="scroll-indicator">
+      <span>Scroll Down</span>
+      <div class="scroll-arrow"></div>
+    </a>
+  </section>
+
+  <!-- ========== ABOUT SECTION ========== -->
+  <section class="about" id="about">
+    <div class="section-container">
+      <div class="about-grid">
+        <!-- Left: Image -->
+        <div class="about-img-col">
+          <div class="about-img-wrap">
+            <div class="neon-frame"></div>
+            <img src="Saif.jpg" alt="Saif Sufian Tonmoy" class="about-img" />
+            <div class="about-exp-badge">
+              <strong>2nd</strong>
+              <span>Year Student</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Content -->
+        <div class="about-content">
+          <span class="section-label">Get To Know Me</span>
+          <h2 class="section-title">About <span class="highlight">Me</span></h2>
+          <p class="about-text">
+           My name is <strong>Saif Sufian Tonmoy</strong> and I am a Computer Science and Engineering student at
+            <strong>Dhaka International University</strong>. I am passionate
+            about programming, software development, and problem-solving.
+            Currently mastering <strong>C</strong>, <strong>Java</strong>, <strong>HTML</strong>, <strong>CSS</strong>
+            while building strong programming fundamentals on a journey toward
+            higher studies abroad.
+          </p>
+          <div class="about-info-grid">
+            <div class="info-item">
+              <span class="info-label">Name</span>
+              <span class="info-value">Saif Sufian Tonmoy</span>
+            </div>
+            <div class="info-item">
+              <span class="info-label">University</span>
+              <span class="info-value">Dhaka International University</span>
+            </div>
+            <div class="info-item">
+              <span class="info-label">Email</span>
+              <span class="info-value">sstonmoy777@gmail.com</span>
+            </div>
+            <div class="info-item">
+              <span class="info-label">Location</span>
+              <span class="info-value">Dhaka, Bangladesh</span>
+            </div>
+          </div>
+
+          <!-- Skills bar -->
+          <div class="skills-section">
+            <div class="skill-bar-item">
+              <div class="skill-bar-label"><span>C Programming</span><span>75%</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" data-width="75"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-label"><span>Java (OOP)</span><span>55%</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" data-width="55"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-label"><span>Problem Solving</span><span>70%</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" data-width="70"></div></div>
+            </div>
+          </div>
+
+          <div class="about-buttons">
+            <a href="mailto:sstonmoy777@gmail.com" class="btn btn-primary">
+              <span>Hire Me</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+            <a href="#" class="btn btn-outline" download>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7,10 12,15 17,10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              <span>Download CV</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PROJECTS SECTION ========== -->
+  <section class="projects" id="projects">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-label">What I've Built</span>
+        <h2 class="section-title">Recent <span class="highlight">Projects</span></h2>
+        <p class="section-desc">A showcase of my programming journey and hands-on projects.</p>
+      </div>
+
+      <div class="projects-grid">
+
+        <!-- Project 1 -->
+        <div class="project-card" data-index="01">
+          <div class="project-img-wrap">
+            <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?w=600&q=80" alt="C Programming Practice" class="project-img" />
+            <div class="project-overlay">
+              <a href="#" class="project-live-btn">View Project</a>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags">
+              <span class="p-tag">C</span>
+              <span class="p-tag">CLI</span>
+              <span class="p-tag">Algorithms</span>
+            </div>
+            <h3 class="project-title">C Programming Practice</h3>
+            <p class="project-desc">A collection of C programs covering arrays, pointers, functions, file I/O, and algorithmic problem-solving exercises built during coursework.</p>
+            <a href="#" class="project-link">
+              Explore Project
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-card" data-index="02">
+          <div class="project-img-wrap">
+            <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=600&q=80" alt="Java OOP Programs" class="project-img" />
+            <div class="project-overlay">
+              <a href="#" class="project-live-btn">View Project</a>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags">
+              <span class="p-tag">Java</span>
+              <span class="p-tag">OOP</span>
+              <span class="p-tag">Spring Boot</span>
+            </div>
+            <h3 class="project-title">Java OOP Programs</h3>
+            <p class="project-desc">Object-Oriented Programming exercises in Java — exploring classes, inheritance, polymorphism, and encapsulation with a Student Task Manager prototype.</p>
+            <a href="#" class="project-link">
+              Explore Project
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="project-card" data-index="03">
+          <div class="project-img-wrap">
+            <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=600&q=80" alt="Future Web Projects" class="project-img" />
+            <div class="project-overlay">
+              <a href="#" class="project-live-btn">Coming Soon</a>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags">
+              <span class="p-tag">HTML/CSS</span>
+              <span class="p-tag">JavaScript</span>
+              <span class="p-tag">Web</span>
+            </div>
+            <h3 class="project-title">Future Web Projects</h3>
+            <p class="project-desc">Upcoming web development projects combining frontend skills with backend technologies — part of a roadmap toward full-stack development.</p>
+            <a href="#" class="project-link">
+              Coming Soon
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== TESTIMONIALS SECTION ========== -->
+  <section class="testimonials" id="testimonials">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-label">Kind Words</span>
+        <h2 class="section-title">What People <span class="highlight">Say</span></h2>
+      </div>
+
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <div class="quote-icon">"</div>
+          <p class="testimonial-text">
+            Saif is one of the most dedicated students I've seen. His enthusiasm for learning programming fundamentals and his consistent effort to go beyond the syllabus is truly impressive.
+          </p>
+          <div class="testimonial-author">
+            <img src="https://i.pravatar.cc/80?img=12" alt="Dr. Rahman" class="testimonial-avatar" />
+            <div>
+              <strong>Prof. Dr. Md. Abdul Based</strong>
+              <span>Chairman (Acting) — DIU</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="quote-icon">"</div>
+          <p class="testimonial-text">
+            Working alongside Saif during lab sessions is always a pleasure. He brings energy, asks the right questions, and helps others understand difficult concepts. A natural collaborator.
+          </p>
+          <div class="testimonial-author">
+            <img src="https://i.pravatar.cc/80?img=33" alt="Classmate" class="testimonial-avatar" />
+            <div>
+              <strong>Mohammad Hossain</strong>
+              <span>Classmate & Study Partner</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FEATURED WORK SECTION ========== -->
+  <section class="featured" id="featured">
+    <div class="section-container">
+      <div class="featured-grid">
+        <div class="featured-content">
+          <span class="section-label">My Best Work</span>
+          <h2 class="section-title">Learning Through <span class="highlight">Building</span></h2>
+          <p class="featured-text">
+            Every project I build is a step forward in my journey. From writing my first C program "Hello World" to exploring Java OOP concepts, Html, Css each line of code teaches me something new. I believe in hands-on learning — the best way to grow as a developer is to build, break, and build again.
+          </p>
+          <ul class="featured-list">
+            <li><span class="list-dot"></span> Strong foundation in C & Java programming</li>
+            <li><span class="list-dot"></span> Exploring Object-Oriented Design Patterns</li>
+            <li><span class="list-dot"></span> Version control with Git & GitHub</li>
+            <li><span class="list-dot"></span> Aiming for Spring Boot & full-stack development</li>
+          </ul>
+          <a href="#projects" class="btn btn-primary">See All Projects</a>
+        </div>
+        <div class="featured-img-col">
+          <div class="featured-img-wrap">
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=700&q=80" alt="Coding Workspace" class="featured-img" />
+            <div class="featured-glow"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ACHIEVEMENTS SECTION ========== -->
+  <section class="achievements" id="achievements">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-label">Milestones</span>
+        <h2 class="section-title">My <span class="highlight">Achievements</span></h2>
+      </div>
+
+      <div class="achievements-grid">
+        <div class="achievement-card">
+          <div class="achievement-icon">&#128187;</div>
+          <h3>Programming Milestones</h3>
+          <p>Completed C language fundamentals and advanced into Java. Built multiple algorithm-focused programs and solved data structure challenges.</p>
+          <ul class="achievement-list">
+            <li>C Language — Core Mastery</li>
+            <li>Java OOP Fundamentals</li>
+            <li>50+ Practice Programs</li>
+          </ul>
+        </div>
+
+        <div class="achievement-card">
+          <div class="achievement-icon">&#9881;</div>
+          <h3>Software Dev Skills</h3>
+          <p>Adopted Git version control, explored Spring Boot architecture, and developed a portfolio Student Task Manager project concept.</p>
+          <ul class="achievement-list">
+            <li>Git & GitHub Workflow</li>
+            <li>Spring Boot Exploration</li>
+            <li>Clean Code Practices</li>
+          </ul>
+        </div>
+
+        <div class="achievement-card achievement-card--accent">
+          <div class="achievement-icon">&#127919;</div>
+          <h3>Future Goals</h3>
+          <p>Planning to pursue higher studies abroad, contribute to open-source projects, and become a full-stack developer with expertise in modern web technologies.</p>
+          <ul class="achievement-list">
+            <li>Higher Studies Abroad</li>
+            <li>Full-Stack Development</li>
+            <li>Open Source Contributor</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT SECTION ========== -->
+  <section class="contact" id="contact">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-label">Let's Connect</span>
+        <h2 class="section-title">Get In <span class="highlight">Touch</span></h2>
+        <p class="section-desc">Have a project, opportunity, or just want to say hello? My inbox is open.</p>
+      </div>
+
+      <div class="contact-grid">
+        <!-- Left: Info + Image -->
+        <div class="contact-info-col">
+          <img src="https://images.unsplash.com/photo-1586717791821-3f44a563fa4c?w=600&q=80" alt="Communication" class="contact-img" />
+          <div class="contact-details">
+            <div class="contact-item">
+              <div class="contact-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              </div>
+              <div>
+                <span class="contact-label">Email</span>
+                <a href="mailto:sstonmoy777@gmail.com" class="contact-value">sstonmoy777@gmail.com</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div>
+                <span class="contact-label">Location</span>
+                <span class="contact-value">Dhaka, Bangladesh</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Form -->
+        <div class="contact-form-col">
+          <form class="contact-form" id="contactForm">
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" placeholder="John Doe" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Your Email</label>
+              <input type="email" id="email" name="email" placeholder="john@example.com" required />
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="Project Collaboration" />
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell me about your project or just say hi..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">
+              <span>Send Message</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22,2 15,22 11,13 2,9"/></svg>
+            </button>
+            <div class="form-success" id="formSuccess">
+              ✅ Message sent successfully! I'll get back to you soon.
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-top">
+        <a href="#home" class="nav-logo">
+          <span class="logo-bracket">&lt;</span>Portfolio<span class="logo-bracket">/&gt;</span>
+        </a>
+        <div class="footer-social">
+          <a href="mailto:sstonmoy777@gmail.com" class="social-link">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </a>
+          <a href="https://github.com" target="_blank" class="social-link">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+          </a>
+          <a href="https://linkedin.com" target="_blank" class="social-link">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer-divider"></div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 <span class="highlight">Saif Sufian Tonmoy</span>. All rights reserved.</p>
+        <p>Crafted with ❤️ in Dhaka, Bangladesh</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 15l-6-6-6 6"/></svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
